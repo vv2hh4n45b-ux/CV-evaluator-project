@@ -1,0 +1,21 @@
+Vārds: Andris Ozoliņš  
+Amats: IT students / Jaunākais programmētājs  
+
+Kopsavilkums:  
+IT students ar pamatzināšanām Python valodā un interesi par automatizāciju un datu apstrādi.  
+
+Pieredze:  
+- Izveidojis vairākus mācību projektus ar Python (skripti un datu vizualizācija).  
+- Pamata zināšanas Git un GitHub lietošanā.  
+- Veicis datu tīrīšanu un analīzi ar Excel un pandas (pašmācībā).  
+
+Izglītība:  
+- Latvijas Universitāte — Datorzinātnes 2. kurss.  
+
+Prasmes:  
+- Python, pandas, Git (pamatzināšanas)  
+- SQL (pamatzināšanas)  
+- HTML, CSS, JavaScript (pamati)  
+
+Papildus:  
+- Aktīvi piedalos Python kopienas meetup pasākumos un tiešsaistes kursos.

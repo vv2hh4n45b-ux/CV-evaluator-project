@@ -1,0 +1,31 @@
+Darba nosaukums: Junior Python izstrādātājs
+
+Uzņēmums: TechNova Solutions
+
+Apraksts:
+Mēs meklējam entuziastisku un mācīties gatavu Junior Python izstrādātāju, kas pievienosies mūsu datu inženierijas un automatizācijas komandai. Darbs paredz ciešu sadarbību ar pieredzējušiem programmētājiem un datu analītiķiem, lai veidotu un uzturētu datu apstrādes rīkus un API risinājumus.
+
+Galvenie pienākumi:
+- Python skriptu un datu apstrādes risinājumu izstrāde.
+- Automatizācijas procesu uzturēšana (ETL, datu ielāde, tīrīšana, analīze).
+- Darbs ar REST API (izveide, dokumentēšana, testēšana).
+- Koda pārskatīšana (code review) un kļūdu labošana.
+- Sadarbība ar komandu Git vidē.
+
+Prasības:
+- Labas zināšanas Python valodā.
+- Izpratne par datu struktūrām, algoritmiem un OOP principiem.
+- Pamatzināšanas darbā ar Git un REST API.
+- Spēja rakstīt tīru, lasāmu un dokumentētu kodu.
+- Labas komunikācijas prasmes un vēlme mācīties.
+
+Vēlamās prasmes:
+- Pieredze ar pandas, FastAPI vai Flask.
+- Izpratne par datu bāzēm (SQL, PostgreSQL).
+- Zināšanas par Docker vai citām konteinerizācijas tehnoloģijām.
+- Pamatzināšanas par mašīnmācīšanos vai datu analīzi.
+
+Mēs piedāvājam:
+- Elastīgu darba laiku un daļēji attālinātu darbu.
+- Draudzīgu un atbalstošu komandu.
+- Iespēju piedalīties reālos projektos un strauji attīstīties profesionāli.

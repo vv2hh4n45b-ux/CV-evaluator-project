@@ -1,0 +1,23 @@
+Vārds: Laura Kalniņa  
+Amats: Python izstrādātāja / Datu inženierijas asistente  
+
+Kopsavilkums:  
+Jauna Python izstrādātāja ar pieredzi datu apstrādē, automatizācijā un API izstrādē. Darbojusies komandā, izmantojot Git un Agile principus.  
+
+Pieredze:  
+- Datu apstrādes skriptu izstrāde ar Python (pandas, numpy).  
+- Automatizācijas risinājumi datu ielādei no CSV un API avotiem.  
+- Flask API izstrāde un dokumentēšana.  
+- Git izmantošana sadarbības vidē (branching, pull requests).  
+
+Izglītība:  
+- Rīgas Tehniskā universitāte — Datorzinātne (Bakalaurs, 2023).  
+
+Prasmes:  
+- Python, pandas, Flask, REST API  
+- Git, Docker, SQL  
+- Datu apstrāde un ETL procesi  
+- Linux komandrinda  
+
+Papildus:  
+- Labas komunikācijas prasmes, vēlme mācīties un attīstīties datu inženierijas jomā.  

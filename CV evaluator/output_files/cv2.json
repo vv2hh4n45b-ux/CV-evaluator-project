@@ -1,0 +1,22 @@
+{
+ "match_score": 65,
+ "summary": "Andris Ozoliņš ir potenciāls kandidāts, kuram ir pamatzināšanas un liela vēlme mācīties, taču viņam trūkst praktiskas pieredzes vairākās galvenajās jomās, kas minētas darba aprakstā. Viņš varētu būt piemērots, ja uzņēmums ir gatavs ieguldīt apmācībā.",
+ "strengths": [
+  "Pamatzināšanas Python valodā",
+  "Pamatzināšanas Git un GitHub lietošanā",
+  "Interese par automatizāciju un datu apstrādi",
+  "Pašmācības pieredze ar pandas datu tīrīšanā un analīzē",
+  "Vēlme mācīties un attīstīties (aktīva dalība Python kopienā)",
+  "Pamatzināšanas SQL"
+ ],
+ "missing_requirements": [
+  "Pieredze ar REST API (izveide, dokumentēšana, testēšana)",
+  "Pieredze ar automatizācijas procesiem (ETL, datu ielāde, tīrīšana, analīze) reālos projektos",
+  "Pieredze koda pārskatīšanā un kļūdu labošanā",
+  "Izpratne par datu struktūrām, algoritmiem un OOP principiem (nav tieši minēta, bet varētu izrietēt no izglītības)",
+  "Spēja rakstīt tīru, lasāmu un dokumentētu kodu (nav pierādījumu CV)",
+  "Pieredze ar Flask vai FastAPI",
+  "Pieredze ar Docker"
+ ],
+ "verdict": "possible match"
+}

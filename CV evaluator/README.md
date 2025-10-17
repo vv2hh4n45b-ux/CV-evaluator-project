@@ -1,0 +1,1 @@
+Izveidot Python lietotni, kas salīdzina vienu darba aprakstu (JD) ar trim kandidātu CV, lai noteiktu katra kandidāta atbilstības līmeni un ieteikumu tālākai intervijai.

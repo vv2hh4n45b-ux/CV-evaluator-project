@@ -1,0 +1,22 @@
+{
+ "match_score": 5,
+ "summary": "Elīnas Jansones CV neatbilst Junior Python izstrādātāja amata prasībām. Viņas pieredze un prasmes ir grafiskā dizaina jomā, un nav redzamas nekādas atbilstošas zināšanas vai pieredze Python programmēšanā vai datu inženierijā.",
+ "strengths": [
+  "Komunikācijas prasmes (vispārīgi, nav specifiski saistītas ar programmēšanu)"
+ ],
+ "missing_requirements": [
+  "Labas zināšanas Python valodā",
+  "Izpratne par datu struktūrām, algoritmiem un OOP principiem",
+  "Pamatzināšanas darbā ar Git un REST API",
+  "Spēja rakstīt tīru, lasāmu un dokumentētu kodu",
+  "Pieredze ar Python skriptu un datu apstrādes risinājumu izstrādi",
+  "Pieredze ar automatizācijas procesiem (ETL, datu ielāde, tīrīšana, analīze)",
+  "Pieredze ar REST API (izveide, dokumentēšana, testēšana)",
+  "Pieredze koda pārskatīšanā un kļūdu labošanā",
+  "Pieredze ar pandas, FastAPI vai Flask",
+  "Izpratne par datu bāzēm (SQL, PostgreSQL)",
+  "Zināšanas par Docker vai citām konteinerizācijas tehnoloģijām",
+  "Pamatzināšanas par mašīnmācīšanos vai datu analīzi"
+ ],
+ "verdict": "not a match"
+}

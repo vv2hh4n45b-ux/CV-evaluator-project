@@ -1,0 +1,20 @@
+{
+ "match_score": 90,
+ "summary": "Laura Kalniņa ir lieliska kandidāte Junior Python izstrādātāja amatam. Viņas CV demonstrē spēcīgu atbilstību visām galvenajām prasībām un daudzām vēlamajām prasmēm, kas minētas darba aprakstā.",
+ "strengths": [
+  "Python skriptu un datu apstrādes risinājumu izstrāde (pandas, numpy)",
+  "Automatizācijas risinājumi datu ielādei un ETL procesi",
+  "Flask API izstrāde un dokumentēšana, pieredze ar REST API",
+  "Git izmantošana sadarbības vidē (branching, pull requests)",
+  "Izpratne par datu bāzēm (SQL)",
+  "Zināšanas par Docker",
+  "Labas komunikācijas prasmes un vēlme mācīties",
+  "Datorzinātnes bakalaura grāds"
+ ],
+ "missing_requirements": [
+  "Tieša pieredze ar FastAPI (minēta kā vēlama, bet nav obligāta)",
+  "Tieša pieredze ar PostgreSQL (minēta kā vēlama, bet nav obligāta)",
+  "Tieša pieredze ar mašīnmācīšanos vai datu analīzi (minēta kā vēlama, bet nav obligāta)"
+ ],
+ "verdict": "strong match"
+}
